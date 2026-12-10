@@ -21,10 +21,10 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: ht
-source-wordcount: '1325'
-ht-degree: 100%
+source-git-commit: 6818f065d98a8ff072cd44a72ed24da57745dc68
+workflow-type: tm+mt
+source-wordcount: '1342'
+ht-degree: 98%
 ---
 # [!DNL Experience Manager] 發行藍圖 {#aem-releases-roadmap}
 
@@ -61,20 +61,20 @@ ht-degree: 100%
 | 維護版本 [29023](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | 自動更新 | 2026 年 10 月 26 至 28 日 | 已更新 |
 | 功能版本 [2026.10.0](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | 功能啟用 | 2026 年 10 月 29 日 | 已啟用 |
 | 維護版本 [29251](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | 自動更新 | 2026 年 11 月 9-11 日 | 已更新 |
-| 功能版本 [2026.11.0](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 功能啟用 | 2026 年 11 月 19 日 | 已啟用 |
+| 功能版本 [2026.11.0](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-11-0) | 功能啟用 | 2026 年 11 月 19 日 | 已啟用 |
+| 維護版本 [29643](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 自動更新 | 2026 年 12 月 7 至 9 日 | 已更新 |
+| 功能版本[2026.12.0](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | 功能啟用 | 2026 年 12 月 10 日 | 已啟用 |
 
 ### 即將發布的 [!DNL Cloud Service] 版本 {#upcoming}
 
 | 發行 | 事件 | 排程 | 狀態 |
 |---|---|---|---|
-| 維護版本 [29643](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | 自動更新 | 2026 年 12 月 7 至 9 日 | Target |
-| 功能版本 2026.12.0 | 功能啟用 | 2026 年 12 月 10 日 | Target |
 | 維護版本 | 自動更新 | 2027 年 1 月 11 至 13 日 | Target |
-| 維護版本 | 自動更新 | 2027 年 1 月 25 至 27 日 | Target |
+| 維護版本 | 自動更新 | 2027 年 1 月 25 至 27 日 | 目標 |
 | 功能版本 2027.1.0 | 功能啟用 | 2027 年 1 月 28 日 | Target |
 | 維護版本 | 自動更新 | 2027 年 2 月 8 日至 10 日 | Target |
-| 維護版本 | 自動更新 | 2027 年 2 月 22 日至 24 日 | Target |
-| 功能版本 2027.2.0 | 功能啟用 | 2027 年 2 月 25 日 | Target |
+| 維護版本 | 自動更新 | 2027 年 2 月 22 日至 24 日 | 目標 |
+| 功能版本 2027.2.0 | 功能啟用 | 2027 年 2 月 25 日 | 目標 |
 
 >[!CAUTION]
 >
@@ -98,14 +98,14 @@ ht-degree: 100%
 | [!DNL Experience Manager] 6.5 LTS [Service Pack 1](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65-lts/content/release-notes/release-notes) | 6.5.LTS.SP1 | Service Pack | 2025 年 8 月 28 日 | 已啟用 |
 | [!DNL Experience Manager] 6.5 LTS [Service Pack 2](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65-lts/content/release-notes/release-notes) | 6.5.LTS.SP2 | Service Pack | 2026 年 2 月 19 日 | 已啟用 |
 | [!DNL Experience Manager] 6.5 LTS [Service Pack 3](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65-lts/content/release-notes/release-notes) | 6.5.LTS.SP3 | Service Pack | 2026 年 8 月 20 日 | 已啟用 |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 4 | 6.5.LTS.SP4 | Service Pack | 2027 年 2 月 18 日 | Target |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 5 | 6.5.LTS.SP5 | Service Pack | 2027 年 5 月 20 日 | Target |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 6 | 6.5.LTS.SP6 | Service Pack | 2027 年 8 月 19 日 | Target |
-| [!DNL Experience Manager] 6.5 LTS Service Pack 7 | 6.5.LTS.SP7 | Service Pack | 2027 年 11 月 18 日 | Target |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 4 | 6.5.LTS.SP4 | Service Pack | 2027 年 2 月 18 日 | 目標 |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 5 | 6.5.LTS.SP5 | Service Pack | 2027 年 5 月 20 日 | 目標 |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 6 | 6.5.LTS.SP6 | Service Pack | 2027 年 8 月 19 日 | 目標 |
+| [!DNL Experience Manager] 6.5 LTS Service Pack 7 | 6.5.LTS.SP7 | Service Pack | 2027 年 11 月 18 日 | 目標 |
 
 >[!NOTE]
 >
-> Adobe 建議在每個 AEM 6.5 LTS Service Pack 發行時採用。規劃每季更新，以受益於最新功能、增強功能和錯誤修正。
+> Adobe 建議在每個 AEM 6.5 LTS Service Pack 發行時採用。 規劃每季更新，以受益於最新功能、增強功能和錯誤修正。
 > 
 > 安全性修正僅適用於最新 Service Pack。
 
@@ -121,7 +121,7 @@ ht-degree: 100%
 | [!DNL Experience Manager] 6.5 [Service Pack 23](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/release-notes/service-pack/6-5-23) | 6.5.23.0 | Service Pack | 2025 年 5 月 22 日 | 已啟用 |
 | [!DNL Experience Manager] 6.5 [Service Pack 24](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/release-notes/service-pack/6-5-24) | 6.5.24.0 | Service Pack | 2025 年 11 月 26 日 | 已啟用 |
 | [!DNL Experience Manager] 6.5 [Service Pack 25](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/release-notes/service-pack/6-5-25) | 6.5.25.0 | Service Pack | 2026 年 5 月 21 日 | 已啟用 |
-| [!DNL Experience Manager] 6.5 [Service Pack 26](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | Service Pack | 2026 年 11 月 12 日 | Target |
+| [!DNL Experience Manager] 6.5 [Service Pack 26](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | Service Pack | 2026 年 11 月 12 日 | 目標 |
 
 >[!AVAILABILITY]
 >
